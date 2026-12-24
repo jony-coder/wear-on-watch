@@ -1,0 +1,9 @@
+torch>=2.2
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+tabulate>=0.9
+pytest>=8.0
+ziglang>=0.13      # C compiler that can target Cortex-M4
+unicorn>=2.0       # Cortex-M4 emulator
+pyelftools>=0.31

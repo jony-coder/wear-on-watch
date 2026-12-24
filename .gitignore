@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# WEAR is CC BY-NC-SA: never commit the data, or weights trained on it
+data/
+runs/
+build/
+results/FAKE/
+results/*_quick/
